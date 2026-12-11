@@ -1,10 +1,10 @@
 issuer,category,count,share
-(none),ministerial,162948,0.8450
-لوزير التعليم العالي والبحث العلمي والابتكار,ministerial,5913,0.0307
-للأمين العام للحكومة,governmental,2403,0.0125
-للوزير المنتدب لدى وزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المكلف بالتعليم العالي والبحث العلمي,ministerial,1753,0.0091
+(none),ministerial,163107,0.8443
+لوزير التعليم العالي والبحث العلمي والابتكار,ministerial,5912,0.0306
+للأمين العام للحكومة,governmental,2403,0.0124
+للوزير المنتدب لدى وزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المكلف بالتعليم العالي والبحث العلمي,ministerial,1752,0.0091
 لوزير الداخلية,ministerial,1597,0.0083
-لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات,ministerial,1527,0.0079
+لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات,ministerial,1526,0.0079
 لمجلس المنافسة,regulatory,954,0.0049
 لوزيرة الاقتصاد والمالية,ministerial,823,0.0043
 لوزير التربية الوطنية والتعليم الأولي والرياضة,ministerial,787,0.0041
@@ -12,7 +12,7 @@ issuer,category,count,share
 لوزير التجهيز والماء,ministerial,480,0.0025
 لوزير الاقتصاد والمالية وإصلاح الإدارة,ministerial,421,0.0022
 لوزير الصحة والحماية الاجتماعية,ministerial,418,0.0022
-لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابا ت,ministerial,343,0.0018
+لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابا ت,ministerial,342,0.0018
 لوزيرة الانتقال الطاقي والتنمية المستدامة,ministerial,320,0.0017
 لوزير النقل واللوجيستيك,ministerial,307,0.0016
 لوزير الصحة,ministerial,296,0.0015
@@ -24,87 +24,89 @@ issuer,category,count,share
 لرئيس الحكومة,governmental,227,0.0012
 لوزير التربية الوطنية والتعليم العالي وتكوين الأطر والبحث العلمي,ministerial,209,0.0011
 لوزير الطاقة والمعادن والبيئة,ministerial,207,0.0011
+du ministre des finances,ministerial,201,0.0010
 لوزير العدل,ministerial,191,0.0010
-du ministre des finances,ministerial,190,0.0010
 لوزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي,ministerial,174,0.0009
 لوزير الداخلية ووزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات,ministerial,169,0.0009
 لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات ووزير الاقتصاد والمالية وإصلاح الإدارة,ministerial,169,0.0009
-لوزير الصناعة والتجارة,ministerial,164,0.0009
+لوزير الصناعة والتجارة,ministerial,164,0.0008
 لوزيرة إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة,ministerial,139,0.0007
 لوزير الفلاحة والاستثمار الفلاحي,ministerial,134,0.0007
 لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات والوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية,ministerial,130,0.0007
 لوزير الاقتصاد والمالية,ministerial,128,0.0007
 لوزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي، الناطق الرسمي باسم الحكومة,ministerial,127,0.0007
+du ministre des travaux publics et des communications,ministerial,124,0.0006
+du ministre de l'agriculture et de la réforme agraire,ministerial,117,0.0006
 للوزيرة المنتدبة لدى رئيس الحكومة المكلفة بالانتقال الرقمي وإصلاح الإدارة,governmental,115,0.0006
-du ministre de l'agriculture et de la réforme agraire,ministerial,112,0.0006
-du ministre des travaux publics et des communications,ministerial,109,0.0006
 لوزير الطاقة والمعادن والماء والبيئة,ministerial,107,0.0006
 لوزير الاقتصاد والمالية والنجاعة العمومية,ministerial,101,0.0005
 للمدير العام للأمن الوطني,regulatory,96,0.0005
 لوزيرة السياحة والصناعة التقليدية والاقتصاد الاجتماعي والتضامني,ministerial,93,0.0005
+du directeur de l'Office régional de mise en valeur agricole du Haouz,ministerial,88,0.0005
 لوزيرة التضامن والإدماج الاجتماعي والأسرة,ministerial,83,0.0004
 لوزيرة السياحة والصناعة التقليدية والنقل الجوي والاقتصاد الاجتماعي,ministerial,80,0.0004
 لوزير الفلاحة والاصلاح الزراعي,ministerial,78,0.0004
 لوزير المالية والاستثمارات,ministerial,78,0.0004
 للمندوب السامي للتخطيط,ministerial,72,0.0004
+du Premier ministre,governmental,65,0.0003
 لوزير المالية,ministerial,64,0.0003
 للوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية وكاتبة الدولة لدى وزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات المكلفة بالصيد البحري,ministerial,63,0.0003
 لوالي الجهة الشرقية,regulatory,63,0.0003
 لوزير الشؤون الخارجية والتعاون الإفريقي والمغاربة المقيمين بالخارج,ministerial,63,0.0003
-du directeur de l'Office régional de mise en valeur agricole du Haouz,ministerial,61,0.0003
 وقع بالجريدة الرسمية,other,61,0.0003
 "du ministre de l’éducation nationale, de l’enseignement supérieur, de la formation des cadres et de la recherche scientifique",ministerial,60,0.0003
-du Premier ministre,governmental,59,0.0003
+royal,governmental,56,0.0003
 لمدير المعهد المغربي للتقييس,regulatory,55,0.0003
 لوزير التعليم العالي والعحث العلمي والابتكار,ministerial,54,0.0003
 لوزير الصناعة والتجارة والاقتصاد الأخضر والرقمي,ministerial,54,0.0003
 لوزير التربية الوطنية,ministerial,53,0.0003
 لوالي بنك المغرب,regulatory,51,0.0003
 لوزير التعليم العاجي والبحث العلمي والابتكار,ministerial,51,0.0003
+du ministre de l'intérieur,ministerial,48,0.0002
 لوزير الثقافة والشباب والرياضة,ministerial,48,0.0002
 "du ministre de l’industrie, du commerce et de la mise à niveau de l’économie",ministerial,46,0.0002
 لمجلس هيئة مراقبة التأمينات والاحتياط الاجتماعي,regulatory,44,0.0002
+du ministre de la justice,ministerial,43,0.0002
 لوزير الشغل والإدماج المهني,ministerial,43,0.0002
-du ministre de la justice,ministerial,42,0.0002
 لوالي جهة مراكش - آسفي,ministerial,42,0.0002
-du ministre de l'intérieur,ministerial,41,0.0002
 لوزير التربية الوطنية والتكوين المهني,ministerial,40,0.0002
+"du ministre du commerce, de l'industrie, des mines et de la marine marchande",ministerial,39,0.0002
 لوزير التعليم العا ي والبحث العلمي والابتكار,ministerial,39,0.0002
 du ministre d'Etat chargé de l'intérieur,ministerial,38,0.0002
 du ministre de l'enseignement supérieur,ministerial,38,0.0002
 للمندوب العام لإدارة السجون وإعادة الإدماج,ministerial,38,0.0002
+du ministre de la santé publique,ministerial,37,0.0002
 لوزير التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل,ministerial,37,0.0002
 لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات ووزير الداخلية ووزيرة الاقتصاد والمالية,ministerial,37,0.0002
 لوزير الفلاحة والصيد البحري والسيادة الغذائية,ministerial,37,0.0002
-du ministre de la santé publique,ministerial,36,0.0002
 للمندوب السامي لقدماء المقاومين وأعضاء جيش التحرير,ministerial,36,0.0002
 لمدير المكتب الجهوي للاستثمار الفلاحي لسوس ماسة,ministerial,36,0.0002
 لوزير الثقافة,ministerial,36,0.0002
 لوزير التربية الوطنية و التعليم الأولي والرياضة,ministerial,35,0.0002
 "du ministre de l'éducation nationale, de l'enseignement supérieur, de la formation des cadres et de la recherche scientifique",ministerial,34,0.0002
-"du ministre du commerce, de l'industrie, des mines et de la marine marchande",ministerial,34,0.0002
+"du ministre des affaires administratives, secrétaire général du gouvernement",ministerial,34,0.0002
 للوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية,ministerial,34,0.0002
 "du ministre de l’énergie, des mines, de l’eau et de l’environnement",ministerial,33,0.0002
 لوالي جهة طنجة - تطوان - الحسيمة,ministerial,33,0.0002
 لوزير إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة، الناطق الرسمي باسم الحكومة,ministerial,33,0.0002
 لوزيرة الانتقال الطاقي والتنمية المستدامة ووزيرة الاقتصاد والمالية,ministerial,32,0.0002
-"du ministre des affaires administratives, secrétaire général du gouvernement",ministerial,31,0.0002
 للوزير المنتدب لدى رئيس الحكومة المكلف بالاستثمار والتقائية وتقييم السياسات العمومية,governmental,31,0.0002
 لوزير الصناعة والتجارة ووزيرة الاقتصاد والمالية,ministerial,31,0.0002
 "du ministre de l'industrie, du commerce et des nouvelles technologies",ministerial,30,0.0002
+"du ministre de l'urbanisme, de l'habitat, du tourisme et de l'environnement",ministerial,30,0.0002
 لوالي جهة سوس - ماسة,ministerial,30,0.0002
 لوزير الثقافة والشباب والرياضة، الناطق الرسمي باسم الحكومة,ministerial,30,0.0002
 لوزير السياحة والنقل الجوي والصناعة التقليدية والاقتصاد الاجتماعي,ministerial,30,0.0002
 لوزير الشباب والثقافة والتواصل والوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية,ministerial,30,0.0002
 لوزير التربية الوطنية والتكوين المهني والتعليم العا ي والبحث العلمي,ministerial,29,0.0002
 لوزير التربية الوطنية والتكوين المهني والتعليم العاجي والبحث العلمي,ministerial,29,0.0002
+"du ministre de l'agriculture et de la réforme agraire, du ministre de l'intérieur et du ministre des finances",ministerial,28,0.0001
 du ministre de l’énergie et des mines,ministerial,28,0.0001
 لوزيرة التضامن والتنمية الاجتماعية والمساواة والأسرة,ministerial,28,0.0001
 للرئيس المنتدب للمجلس الأعلى للسلطة القضائية,ministerial,27,0.0001
 لوزير الإدماج الاقتصادي والمقاولة الصغر والتشغيل والكفاءات,ministerial,27,0.0001
 لوزير التربية الوطنية والتعليم ااوجي والرياضة,ministerial,27,0.0001
 "du directeur des mines, de la géologie et de l'énergie",regulatory,26,0.0001
-"du ministre de l'agriculture et de la réforme agraire, du ministre de l'intérieur et du ministre des finances",ministerial,26,0.0001
 للمجلس الأعلى للاتصال السمعي البصري,ministerial,26,0.0001
 لوزير الفلاحة والصيد البحر والتنمية القروية والمياه والغابات,ministerial,26,0.0001
 du ministre de l'énergie et des mines,ministerial,25,0.0001
@@ -122,14 +124,14 @@ du directeur des mines,regulatory,22,0.0001
 "du ministre de l’agriculture, du développement rural et des pêches maritimes",ministerial,21,0.0001
 لرئيسة الحكومة,governmental,21,0.0001
 لوزيرة الطاقة والمعادن والتنمية المستدامة,ministerial,21,0.0001
+du CSCA,regulatory,20,0.0001
 du ministre des finances et de la privatisation,ministerial,20,0.0001
 لوزير التعليم العالي والبحث العلمي وتكوين الأط ر,ministerial,20,0.0001
 لوزير السكنى والتعمير وسياسة المدينة,ministerial,20,0.0001
-du CSCA,regulatory,19,0.0001
+du ministre de l'économie et des finances,ministerial,19,0.0001
 لكاتب الدولة لدى وزير0 السياحة والصناعة التقليدية والاقتصاد الاجتماعي والتضامني المكلف بالصناعة التقليدية والاقتصاد الاجتماعي والتضامني,ministerial,19,0.0001
 لوزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي ، الناطق الرسمي باسم الحكومة,ministerial,19,0.0001
 "du ministre de l'agriculture, de l'équipement et de l'environnement",ministerial,18,0.0001
-du ministre de l'économie et des finances,ministerial,18,0.0001
 لوزير التجهيز والماء والغابات,ministerial,18,0.0001
 لوزير التعليم العالي وتكوين الأطر والبحث العلمي,ministerial,18,0.0001
 لوزير الشؤون الخارأية والتعاون الإفريقي والمغاربة المقيمين بالخارج,ministerial,18,0.0001
@@ -158,7 +160,7 @@ du ministre de l'agriculture et de la pêche maritime,ministerial,15,0.0001
 لو ير الداخلية,ministerial,15,0.0001
 "de la ministre de l'énergie, des mines, de l'eau et de l'environnement",ministerial,14,0.0001
 "du ministre de l'agriculture, du développement rural et des pêches maritimes",ministerial,14,0.0001
-"du ministre de l'urbanisme, de l'habitat, du tourisme et de l'environnement",ministerial,14,0.0001
+du ministre de l'enseignement primaire et secondaire,ministerial,14,0.0001
 du ministre de l'éducation nationale et de la formation des cadres,ministerial,14,0.0001
 لرئيس مجلس جماعة بني افتح,ministerial,14,0.0001
 للوزير المنتدب لدى وزير التجهيز والنقل واللوجيستيك المكلف بالنقل,ministerial,14,0.0001
@@ -166,9 +168,9 @@ du ministre de l'éducation nationale et de la formation des cadres,ministerial,
 لوزير التربية الوطنية و التعليم الأولي و الرياضة,ministerial,14,0.0001
 لوزير الصناعة والتجارة والاستثمار والإدماج الاقتصادي,ministerial,14,0.0001
 لوزيرة السياحة والصناعة التقليدية والاقتصاد الاجتماعي والتضامن ي,ministerial,14,0.0001
-du ministre de l'enseignement primaire et secondaire,ministerial,13,0.0001
 du ministre des finances et des investissements extérieurs,ministerial,13,0.0001
 du ministre délégué auprès du Premier ministre chargé des affaires administratives,governmental,13,0.0001
+royal portant loi,governmental,13,0.0001
 لرئيسة مجلس جماعة مراكش,ministerial,13,0.0001
 لـوزير الـتـربـيـة الـوطـنـيـة والـتـعـلـيم الـعـالـي وتـكـوين الأطـر والـبـحث العلمي,ministerial,13,0.0001
 لكاتب الدولة لدى وزير السياحة والصناعة التقليدية المكلف بالصناعة التقليدية,ministerial,13,0.0001
@@ -180,6 +182,7 @@ du ministre délégué auprès du Premier ministre chargé des affaires administ
 لوالي جهة فاس - مكناس,ministerial,13,0.0001
 لوزير الاشغال العمومية والتكوين المهني وتكوين الاطر,ministerial,13,0.0001
 لوزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي الناطق الرسمي باسم الحكومة,ministerial,13,0.0001
+du ministre de l'éducation nationale,ministerial,12,0.0001
 du ministre des travaux publics et des communi- cations,ministerial,12,0.0001
 تأديبي لرئيس المجلس الوطني لهيئة المهندسين المعماريين,regulatory,12,0.0001
 لرئيس الحكومة ووزير التعليم العالي والبحث العلمي والابتكار,governmental,12,0.0001
@@ -192,7 +195,6 @@ du ministre des travaux publics et des communi- cations,ministerial,12,0.0001
 لوزير الفلاحة والصيد البحر والتنمية القروية والمياه والغابا ت,ministerial,12,0.0001
 لوزيرة التضامن والمرأة والأسرة والتنمية الاجتماعية,ministerial,12,0.0001
 "du ministre de l'industrie, du commerce et de la mise à niveau de l'économie",ministerial,11,0.0001
-du ministre de l'éducation nationale,ministerial,11,0.0001
 "du ministre des travaux publics, de la formation professionnelle et de la formation des cadres",ministerial,11,0.0001
 لكاتب الدولة لدى وزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المكلف بالتعليم العالي والبحث العلمي,ministerial,11,0.0001
 للوزير المنتدب لدى رئيس الحكومة المكلف بالعلاقات مع البرلمان، الناطق الرسمي باسم الحكومة,parliamentary,11,0.0001
@@ -220,6 +222,7 @@ du ministre du commerce et de l'industrie,ministerial,10,0.0001
 لوزيرة السياحة والصناعة التقليدية والنقل الجوي والاقتصا د الاجتماعي,ministerial,10,0.0001
 du directeur général de l'Agence nationale de réglementation des télécommunications,regulatory,9,0.0000
 du ministre d'Etat chargé des affaires étrangères,ministerial,9,0.0000
+"du ministre de l'enseignement supérieur, de la formation des cadres et de la recherche scientifique",ministerial,9,0.0000
 "du ministre de l'enseignement supérieur, de la recherche scientifique et de la formation des cadres",ministerial,9,0.0000
 "du ministre de l'énergie, des mines, de l'eau et de l'environnement",ministerial,9,0.0000
 du ministre de l’agriculture et de la pêche maritime,ministerial,9,0.0000
@@ -241,7 +244,8 @@ du ministre de l’intérieur,ministerial,9,0.0000
 لوزير الطاقة والمعادن والماء والبيئة ووزير الاقتصاد والمالية,ministerial,9,0.0000
 du ministre d'Etat chargé de l'information,ministerial,8,0.0000
 "du ministre d'Etat chargé de l'intérieur, du ministre de l'agriculture et de la réforme agraire et du ministre des finances",ministerial,8,0.0000
-"du ministre de l'enseignement supérieur, de la formation des cadres et de la recherche scientifique",ministerial,8,0.0000
+du ministre du travail et des affaires sociales,ministerial,8,0.0000
+du secrétaire d'Etat auprès du Premier ministre chargé de la jeunesse et des sports,governmental,8,0.0000
 لرئيس مجلس جماعة تطوان,ministerial,8,0.0000
 للوزير الأول,ministerial,8,0.0000
 لوالي جهة طنجة - تطوان,ministerial,8,0.0000
@@ -252,8 +256,6 @@ du ministre d'Etat chargé de l'information,ministerial,8,0.0000
 du ministre de l'agriculture et de la mise en valeur agricole,ministerial,7,0.0000
 "du ministre de l'économie, des finances, de la privatisation et du tourisme",ministerial,7,0.0000
 du ministre de l’économie et des finances,ministerial,7,0.0000
-du ministre du travail et des affaires sociales,ministerial,7,0.0000
-du secrétaire d'Etat auprès du Premier ministre chargé de la jeunesse et des sports,governmental,7,0.0000
 لرئيس مجلس جماعة أولاد تايمة,ministerial,7,0.0000
 للوزير المنتدب لدى وزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المكلف بالتعليم العالي والبحث العلم ي,ministerial,7,0.0000
 لوالي جهة مكناس ـ تافيلالت,ministerial,7,0.0000
@@ -267,7 +269,9 @@ du secrétaire d'Etat auprès du Premier ministre chargé de la jeunesse et des 
 لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات ل,ministerial,7,0.0000
 لوزيرة الانتقال الطاقي والتنمية المستدامة ووزير الصناعة والتجارة,ministerial,7,0.0000
 du gouverneur de Bank Al-Maghrib,regulatory,6,0.0000
+du ministre d'Etat chargé de la coopération et de la formation des cadres,ministerial,6,0.0000
 "du ministre du travail, des affaires sociales, de la jeunesse et des sports",ministerial,6,0.0000
+du secrétaire d'Etat auprès du Premier ministre chargé du plan et du développement régional,governmental,6,0.0000
 du secrétaire d'Etat aux finances,ministerial,6,0.0000
 تأديبي لرئيس المجلس الوطني للهيئة الوطنية للمهندسين المساحين الطبوغرافيين,regulatory,6,0.0000
 لرئيس مجلس جماعة رباط الخير,ministerial,6,0.0000
@@ -322,7 +326,7 @@ interministériel,ministerial,5,0.0000
 لوزير النقل,ministerial,5,0.0000
 لوزيرة إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة ووزير الداخلية,ministerial,5,0.0000
 du haut commissaire aux anciens résistants et anciens membres de l'armée de libération,ministerial,4,0.0000
-du ministre d'Etat chargé de la coopération et de la formation des cadres,ministerial,4,0.0000
+du ministre d'Etat chargé des affaires culturelles,ministerial,4,0.0000
 du ministre de l'agriculture et de la réforme agraire et du ministre des finances,ministerial,4,0.0000
 du ministre de l'emploi et de la formation professionnelle,ministerial,4,0.0000
 du ministre de l'éducation nationale et de la jeunesse,ministerial,4,0.0000
@@ -378,10 +382,8 @@ du ministre de l'équipement et du transport,ministerial,3,0.0000
 "du ministre du commerce, de l'industrie et du tourisme",ministerial,3,0.0000
 du ministre du tourisme,ministerial,3,0.0000
 "du ministre délégué auprès du Premier ministre, chargé des affaires économiques et générales",governmental,3,0.0000
-du secrétaire d'Etat auprès du Premier ministre chargé du plan et du développement régional,governmental,3,0.0000
 du secrétaire d'Etat à l'enseignement supérieur et à la recherche scientifique,ministerial,3,0.0000
 pétrolier. Arrêté conjoint du ministre de l’énergie et des mines et du ministre des finances et de la privatisation,ministerial,3,0.0000
-royal,ministerial,3,0.0000
 »م.أ.ت.س.ب»,ministerial,3,0.0000
 المجلس الاقتصادي والاجتماعي والبيئي حول مشروع القانون,regulatory,3,0.0000
 لرئيس مجلس جماعة الهراويين,ministerial,3,0.0000
@@ -440,8 +442,11 @@ royal,ministerial,3,0.0000
 مشت7ك للوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية وكاتبة الدولة لدى وزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات المكلفة بالصيد البحري,ministerial,3,0.0000
 ET COMMUNICATIONS Décision ANRT/DG,regulatory,2,0.0000
 au « Bulletin officiel »,other,2,0.0000
+d'arbitrage y afférente avec la Kreditanstalt Für Wiederaufbau. Décret royal,other,2,0.0000
 "du Premier ministre et du ministre de l’éducation nationale, de l’enseignement supérieur, de la formation des cadres et de la recherche scientifique",governmental,2,0.0000
-du ministre d'Etat chargé des affaires culturelles,ministerial,2,0.0000
+du directeur de l'Office régional de mise en valeur agricole du Tafilalèt,ministerial,2,0.0000
+du gouverneur de la province d'Al Hoceima,ministerial,2,0.0000
+du gouverneur de la province de Beni-Mellal,ministerial,2,0.0000
 du ministre d'Etat chargé des postes et télécommu- nications,ministerial,2,0.0000
 du ministre d'Etat chargé des postes et télécommunications,ministerial,2,0.0000
 du ministre de l'agriculture et de la pêche maritime et du ministre de l'économie et des finances,ministerial,2,0.0000
@@ -588,6 +593,7 @@ ET COMMUNICATIONS _____ Décision du directeur général de l’Agence nationale
 "ET COMMUNICATIONS ______ Arrêté du ministre de l’éducation nationale, de l’enseignement supérieur, de la formation des cadres et de la recherche scientifique",ministerial,1,0.0000
 ET COMMUNICATIONS ______ Décision ANRT/DG/,regulatory,1,0.0000
 ET COMMUNICATIONS __________ Décision ANRT/ DG/,regulatory,1,0.0000
+adoptée par la conférence Internationale du travail. Décret royal,other,1,0.0000
 bilatéral relatif au transport aérien entre le gouvernement du Royaume du Maroc et le gouvernement de la République islamique d'Iran. Dahir,other,1,0.0000
 commercial entre le gouvernement du Royaume du Maroc et le gouvernement de la République de Bulgarie. Dahir,other,1,0.0000
 commercial entre le gouvernement du Royaume du Maroc et le gouvernement de la République de l'Argentine. Dahir,other,1,0.0000
@@ -603,10 +609,12 @@ culturel entre le Royaume du Maroc et la République de Côte d'Ivoire. Dahir,ot
 dans l'édition arabe du « Bulletin officiel »,royal,1,0.0000
 de 1398 (1978) portant quatrième prorogation de la convention sur le commerce du blé. Dahir,other,1,0.0000
 de 1973 sur l'intervention en haute mer en cas de pollution par des substances autres que les hydrocarbures. Dahir,other,1,0.0000
+de conces- sion des eaux minérales. Décret royal portant loi,other,1,0.0000
 de concession de la réalisation et de la gestion du centre de formation aux métiers de l’automobile. Décret,other,1,0.0000
 de concession des jeux. Arrêté du ministre de l'intérieur,ministerial,1,0.0000
 de coopération en matière d'artisanat entre le gouvernement du Royaume du Maroc et le gouvernement de la République arabe syrienne. Dahir,other,1,0.0000
 "de coopération judiciaire et juridique en matière civile, commerciale, pénale, familiale, de statut personnel, de liquidation successorale, d'extradition et de transfèrement des condamnés entre le gouvernement du Royaume du Maroc et le gouvernement de la République du Soudan. Dahir",other,1,0.0000
+de coopération économique et technique entre le Royaume du Maroc et la République du Liban. Dahir,other,1,0.0000
 "de coopération économique et technique entre le Royaume du Maroc et le Royaume Hachémite de Jordanie. Accord de coopération en matière de tourisme entre le Royaume du Maroc et le Royaume Hachémite de Jordanie. Accord entre le Royaume du Maroc et le Royaume Hachémite de Jordanie portant réglementation des lignes aériennes régulières. Accord commercial entre le Royaume du Maroc et le Royaume Hachémite de Jordanie. Convention de coopération culturelle entre le Royaume du Maroc et la République démocratique du Soudan. Accord de coopération scientifique et technique entre le gouvernement du Royaume du Maroc et le gouvernement du Royaume d'Espagne. Accord de coopération économique, scientifique et technique entre le gouvernement du Royaume du Maroc et le gouvernement de la République démocratique Allemande. Accord de coopération économique et technique entre le Royaume du Maroc et la République tunisienne. Accord de prêt conclu entre le gouvernement du Royaume du Maroc et la Banque européenne d'investissement. Décret",other,1,0.0000
 de crédit acheteur conclue entre le gouvernement du Royaume du Maroc et le Crédit commercial de France et la Banque marocaine du commerce extérieur-Paris. Décret,other,1,0.0000
 "de crédit conclue entre d'une part, le gouvernement du Royaume du Maroc et d'autre part, la Banque française du commerce extérieur et la Banque marocaine du commerce extérieur. Décret",other,1,0.0000
@@ -628,18 +636,21 @@ de garantie conclu entre le Royaume du Maroc et la Banque internationale pour la
 de la ministre de la santé et du ministre de l'économie et des finances,ministerial,1,0.0000
 "de la ministre de l’énergie, des mines, de l’eau et de l’environnement",ministerial,1,0.0000
 de prêt automatique conclue entre le Royaume du Maroc et le Fonds monétaire Arabe. Décret,other,1,0.0000
+de prêt conclu entre le Gouvernement du Royaume du Maroc et le Gouvernement du Royaume de Belgique. Décret royal,other,1,0.0000
 de prêt conclu entre le Royaume du Maroc et la Banque internationale pour la reconstruction et le développement. Accord de prêt conclu entre le Royaume du Maroc et le Fonds de coopération économique d'outre-mer (Japon). Présignalisation des véhicules. Facultés de médecine et de pharmacie et facultés de médecine dentaire. - Conditions d'accès en première année pour la préparation du diplôme de docteur en médecine ou du diplôme de docteur en médecine dentaire. Rectorats d'universités et des établissements universitaires. - Dépenses des services communs restent à la charge du budget du ministère de l'enseignement supérieur. Douane. - Modification de la quotité du droit de douane applicable à l'importation de certains produits. Arrêté du ministre des finances,ministerial,1,0.0000
 de prêt conclu entre le Royaume du Maroc et la Banque internationale pour la reconstruction et le développement. Avenant,other,1,0.0000
 de prêt conclu entre le Royaume du Maroc et la Banque internationale pour la reconstruction et le développement. Décret,other,1,0.0000
 de prêt conclu entre le Royaume du Maroc et la « Kreditanstalt Für Wiederaufbau ». Décret,other,1,0.0000
 de prêt conclu entre le Royaume du Maroc et le Fonds de l’OPEP pour le développement international. Décret,other,1,0.0000
 "de prêt conclu entre le Royaume du Maroc et les Etats-Unis d'Amérique. Qualification des médecins « spécialistes » et des médecins dits « compétents ». Listes « A » « B » « C » des marchandises, produits et services dont les prix peuvent être réglementés. Laits concentrés, laits en poudre et produits diététiques. — Marges de commercialisation. Emission de bons du Trésor à un mois. Arrêté du ministre des finances",ministerial,1,0.0000
+de prêt conclu entre le Royaume du Maroc et les parties contribuantes au fonds spécial de l'Organisation des pays exportateurs de pétrole. Décret,other,1,0.0000
 de prêt conclu entre le gouvernement du Royaume du Maroc et la Banque africaine de développement. Convention de prêt conclue entre le Royaume du Maroc et le Fonds arabe pour le développement économique et social. Contrat de cautionnement conclu entre le Royaume du Maroc et la Banque européenne d'investissement. Convention de prêt conclue entre le Royaume du Maroc et le Fonds koweïtien pour le développement économique arabe. « Fonds de lutte contre les effets de la sécheresse ». – Création. Convention entre l'Etat et Bank Al-Maghrib pour consentir une avance au Trésor. Douane et impôts indirects. Arrêté du ministre des finances et des investissements extérieurs,ministerial,1,0.0000
 "de prêt conclu entre le gouvernement du Royaume du Maroc et le Fonds arabe pour le développement économique et social. Accords conclus avec un consortium de banques internationales pour la garantie des prêts consentis par lesdites banques à l'Office chérifien des phosphates. Banque nationale pour le développement économique. — Garantie de l'Etat aux emprunts. Assurance à l'exportation. Médecine, chirurgie et pharmacie vétérinaires. — Exercice à titre privé. Énergie électrique fournie par l'Office national de l'électricité. — Tarifs de vente. Énergie électrique. — Tarifs de vente aux consom- mateurs. Radiation d'un immeuble dont la propriété à été transférée à l'Etat. Arrêté conjoint du ministre de l'intérieur, du ministre des finances et du ministre de l'agriculture et de la réforme agraire",ministerial,1,0.0000
 de prêt conclue entre le Royaume du Maroc et le Fonds arabe pour le développement économique et social. Heure légale. Convention de crédit acheteur conclue entre le Royaume du Maroc et Banco Hispano Americano S.A. Service militaire. — Sursis pour études. Qualification des médecins « spécialistes » et des médecins dits « compétents ». — Liste des services agréés de chirurgie générale. Émission d'un emprunt du Trésor à trois ans. Cour suprême. — Liste des avocats admis à assister et représenter les parties. Décision du Premier président de la Cour suprême,judicial,1,0.0000
 de prêt conclue entre le Royaume du Maroc et le Fonds koweïtien pour le développement économique arabe. Décret,other,1,0.0000
 de prêt conclue entre le gouvernement du Royaume du Maroc et la Kreditanstalt Für Wiederaufbau. Décret,other,1,0.0000
 de prêt entre le Royaume du Maroc et la Banque africaine de développement pour le financement du programme d'appui à la réforme de la couverture médicale. Décret,other,1,0.0000
+de prêt passé entre le Gouvernement du Royaume du Maroc et le Gouvernement des Etats-Unis d'Amérique. Décret royal,other,1,0.0000
 de siège entre le gouvernement du Royaume du Maroc et la Conférence ministérielle sur la coopération halieutique entre les Etats africains riverains de l'Océan atlantique (COMHAFAT). Dahir,other,1,0.0000
 de siège entre le gouvernement du Royaume du Maroc et les Cités et gouvernements locaux unis d'Afrique (CGLUA). Dahir,other,1,0.0000
 de vente à tempérament conclue entre le gouvernement du Royaume du Maroc et la Banque islamique de développement. Décret,other,1,0.0000
@@ -649,12 +660,11 @@ du Premier ministre et du ministre de la justice,governmental,1,0.0000
 du Premier ministre et du ministre de l’intérieur,governmental,1,0.0000
 du Premier ministre et ministre de la justice,governmental,1,0.0000
 du directeur de l'Office régional de mise en valeur agricole du Souss-Massa,ministerial,1,0.0000
-du directeur de l'Office régional de mise en valeur agricole du Tafilalèt,ministerial,1,0.0000
 du directeur des mines et de la géologie,regulatory,1,0.0000
+du directeur général du cabinet royal,royal,1,0.0000
 du direction de l’agence nationale de réglementation de télécommunications,regulatory,1,0.0000
-du gouverneur de la province d'Al Hoceima,ministerial,1,0.0000
-du gouverneur de la province de Beni-Mellal,ministerial,1,0.0000
 du gouverneur de la province de Tanger,ministerial,1,0.0000
+du gouverneur de la province de Tétouan,ministerial,1,0.0000
 du haut commissaire à la promotion nationale auprès du Premier ministre,governmental,1,0.0000
 "du ministre chargé de l'aménagement du territoire, de l'environnement, de l'urbanisme et de l'habitat et du ministre de l'économie, des finances, de la privatisation et du tourisme",ministerial,1,0.0000
 du ministre d'Etat chargé des affaires culturelles (service administratif et financier de la Cour royale),ministerial,1,0.0000
@@ -665,6 +675,7 @@ du ministre d'Etat à l'intérieur,ministerial,1,0.0000
 "du ministre d'Etat, chargé de l'agriculture et de la réforme agraire",ministerial,1,0.0000
 "du ministre de l'agriculture et de la pêche maritime, du ministre de l'intérieur et du ministre de l'économie et des finances",ministerial,1,0.0000
 du ministre de l'agriculture et de la réforme agraire et du ministre de l'intérieur,ministerial,1,0.0000
+"du ministre de l'agriculture et de la réforme agraire, chargé des affaires économiques, du ministre des finances, du ministre du commerce, de l'artisanat, de l'industrie et des mines et du ministre des travaux publics et des communications",ministerial,1,0.0000
 "du ministre de l'agriculture, de l'équipement et de l'environnement et du ministre des finances, du commerce, de l'industrie et de l'artisanat",ministerial,1,0.0000
 "du ministre de l'agriculture, du développement rural et des pêches maritimes et du ministre de l'économie et des finances",ministerial,1,0.0000
 du ministre de l'emploi,ministerial,1,0.0000
@@ -681,6 +692,7 @@ du ministre de l'habitat et de l'aménagement du territoire,ministerial,1,0.0000
 du ministre de l'intérieur et du ministre de l'agriculture et de la réforme agraire,ministerial,1,0.0000
 "du ministre de l'intérieur, du ministre des finances et de la privatisation et du ministre de l'agriculture et du développement rural",ministerial,1,0.0000
 "du ministre de l'urbanisme, de l'habitat, du tou- risme et de l'environnement",ministerial,1,0.0000
+"du ministre de l'urbanisme, de l'habitat, du tourisme et de l'environnement et du ministre des finances",ministerial,1,0.0000
 du ministre de l'économie et des finances et du ministre de l'équipement et des transports,ministerial,1,0.0000
 "du ministre de l'économie sociale, des petites et moyennes entreprises et de l'artisanat, chargé des affaires générales du gouvernement",ministerial,1,0.0000
 "du ministre de l'économie, des finances, de la privatisation et du tourisme et du ministre de l'agriculture, du développement rural et des eaux et forêts",ministerial,1,0.0000
@@ -692,6 +704,7 @@ du ministre de l'équipement et de la promotion nationale,ministerial,1,0.0000
 du ministre de la coopération et de la formation des cadres,ministerial,1,0.0000
 "du ministre de la culture, de l'enseignement originel, supérieur et secondaire",ministerial,1,0.0000
 "du ministre de la jeunesse et des sports et du ministre de l'économie, des finances, de la privatisation et du tourisme",ministerial,1,0.0000
+du ministre de la justice et du ministre des finances,ministerial,1,0.0000
 du ministre de la pêche maritime,ministerial,1,0.0000
 du ministre de la santé et du ministre des finances et de la privatisation,ministerial,1,0.0000
 du ministre de l’agriculture et de la pêche maritime et du ministre de l’économie et des finances,ministerial,1,0.0000
@@ -712,6 +725,7 @@ du ministre de l’énergie et des mines et du ministre des finances et de la pr
 du ministre de l’équipement et des transports,ministerial,1,0.0000
 du ministre de l’équipement et du transport,ministerial,1,0.0000
 du ministre des affaires culturelles et du ministre des finances,ministerial,1,0.0000
+du ministre des affaires étrangères et du ministre des finances,ministerial,1,0.0000
 "du ministre des finances et de la privatisation et du ministre de l'aménagement du territoire, de l'eau et de l'environnement",ministerial,1,0.0000
 du ministre des finances et du ministre de la justice,ministerial,1,0.0000
 du ministre des finances et du ministre du tourisme,ministerial,1,0.0000
@@ -737,6 +751,7 @@ du secrétaire d'Etat à la formation des cadres,ministerial,1,0.0000
 "du secrétaire d’Etat auprès du ministre de l’emploi et de la formation professionnelle, chargé de la formation professionnelle",ministerial,1,0.0000
 du secrétaire général du Gouvernement,ministerial,1,0.0000
 du secrétaire général du gouvernement,ministerial,1,0.0000
+du vice-Premier ministre,governmental,1,0.0000
 d’association en matière de pêche maritime entre le Royaume du Maroc et l’Union européenne. Dahir,other,1,0.0000
 d’ouverture de crédit conclue entre le Royaume du Maroc et l’Agence française de développement. Décret,regulatory,1,0.0000
 "entre le Royaume du Maroc et la République Populaire de Pologne sur le développement de la coopération économique, scientifique et technique. Dahir",other,1,0.0000
@@ -749,6 +764,7 @@ erroné paru au « Bulletin officiel,other,1,0.0000
 et de l'accord entre le Royaume du Maroc et la République arabe d'Egypte. Dahir,other,1,0.0000
 et du règlement. — Application de l'article 47 de la Constitution. TEXTES COMMUNS Décret,parliamentary,1,0.0000
 et du règlement. — Application de l'article 47 de la constitution. Décision,parliamentary,1,0.0000
+générale de sécurité sociale conclue entre le Gouvernement du Royaume du Maroc et le Gouvernement de la République fran- çaise et des protocoles,other,1,0.0000
 générale sur la sécurité sociale du 9 juillet 1965 entre le gouvernement du Royaume du Maroc et le gouvernement de la République française. Convention,other,1,0.0000
 internationale de 1973 pour la prévention de la pollution par les navires. Dahir,other,1,0.0000
 internationale pour l'unification de certaines règles sur la saisie conservatoire des navires de mer. Dahir,other,1,0.0000
