@@ -1,0 +1,43 @@
+period,category,count,share,total
+pre-2011,royal,5995,0.0479,125210
+pre-2011,parliamentary,62,0.0005,125210
+pre-2011,governmental,21385,0.1708,125210
+pre-2011,ministerial,66842,0.5338,125210
+pre-2011,regulatory,15239,0.1217,125210
+pre-2011,judicial,0,0.0000,125210
+pre-2011,other,15687,0.1253,125210
+2011 transition,royal,231,0.1358,1701
+2011 transition,parliamentary,0,0.0000,1701
+2011 transition,governmental,299,0.1758,1701
+2011 transition,ministerial,1083,0.6367,1701
+2011 transition,regulatory,56,0.0329,1701
+2011 transition,judicial,0,0.0000,1701
+2011 transition,other,32,0.0188,1701
+term 2012-2015,royal,465,0.0251,18542
+term 2012-2015,parliamentary,0,0.0000,18542
+term 2012-2015,governmental,2190,0.1181,18542
+term 2012-2015,ministerial,12616,0.6804,18542
+term 2012-2015,regulatory,3034,0.1636,18542
+term 2012-2015,judicial,0,0.0000,18542
+term 2012-2015,other,237,0.0128,18542
+term 2016-2020,royal,483,0.0217,22246
+term 2016-2020,parliamentary,0,0.0000,22246
+term 2016-2020,governmental,3145,0.1414,22246
+term 2016-2020,ministerial,13706,0.6161,22246
+term 2016-2020,regulatory,4697,0.2111,22246
+term 2016-2020,judicial,0,0.0000,22246
+term 2016-2020,other,215,0.0097,22246
+term 2021-,royal,416,0.0165,25196
+term 2021-,parliamentary,1,0.0000,25196
+term 2021-,governmental,4251,0.1687,25196
+term 2021-,ministerial,17508,0.6949,25196
+term 2021-,regulatory,2619,0.1039,25196
+term 2021-,judicial,0,0.0000,25196
+term 2021-,other,401,0.0159,25196
+undated,royal,0,0.0000,1
+undated,parliamentary,0,0.0000,1
+undated,governmental,0,0.0000,1
+undated,ministerial,0,0.0000,1
+undated,regulatory,1,1.0000,1
+undated,judicial,0,0.0000,1
+undated,other,0,0.0000,1

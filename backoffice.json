@@ -1,0 +1,13 @@
+{
+  "data": {
+    "type": "research-projects",
+    "attributes": {
+      "title": "Who Actually Makes the Rules",
+      "description": "Who actually makes Moroccan law: dahirs, laws, decrees and orders over a century, measured from the Bulletin officiel indexes of the open Moroccan legal corpus.",
+      "url": "https://github.com/openmoroccangovernment/research-rule-makers",
+      "body": "**Question.** What share of Moroccan norms comes from the king (dahir), parliament (loi), the government (décret), ministers (arrêté), regulators and courts, and how did the mix shift after the 2011 Constitution?\n\n**Method.** We pull every entry of every Bulletin officiel index from the corpus API, normalize the French type labels (`dahir`, `loi`, `décret`, `arrêté`, `décision`, ...) and the Arabic/French issuer lines into seven categories (royal, parliamentary, governmental, ministerial, regulatory, judicial, other), deduplicate the Arabic and French editions of the same text by `textNumber`+`date` (keeping the Arabic edition when the key is missing), and compute counts and shares per year, decade, type and issuer, the pre/post-2011 split, the 2012, 2016 and 2021 government terms, and a delegation ratio (decrees + orders per law).\n\n**Data.** The open Moroccan legal corpus at api.journal.openmoroccangovernment.site, read-only: `/entries` (one row per text listed in an issue's index) and `/issues`. The corpus pipeline is still running, so every figure is a snapshot.\n\n**Outputs.** `data/entries.csv` (normalized rows), `data/by-year.csv`, `data/by-issuer.csv`, `data/delegation.csv`, plus by-decade, by-period, by-split-2011 and by-type tables, and `report.md`. `sync.py` regenerates everything deterministically; a GitHub Actions workflow re-syncs daily.\n\n**Partners.** Moroccan law faculties.\n\n**Limits.** Index lines are not consolidated norms; courts and regulators are under-represented in the Bulletin's indexes; bilingual dedup is exact only when a text number and date are present; categories are a small documented mapping, with raw labels kept in the CSVs.",
+      "active": true,
+      "position": 2
+    }
+  }
+}

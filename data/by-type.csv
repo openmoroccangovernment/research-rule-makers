@@ -1,0 +1,25 @@
+type,type_key,category,count,share
+arrêté,arrete,ministerial,106706,0.5532
+décret,decret,governmental,31212,0.1618
+décision,decision,regulatory,18538,0.0961
+other,other,other,14962,0.0776
+dahir,dahir,royal,7518,0.0390
+avis,avis,regulatory,7017,0.0364
+arrêté conjoint,arrete conjoint,ministerial,5049,0.0262
+erratum,erratum,other,818,0.0042
+(empty),(empty),other,616,0.0032
+dahir-loi,dahir-loi,royal,72,0.0004
+décision conjointe,decision conjointe,regulatory,67,0.0003
+loi,loi,parliamentary,63,0.0003
+décret-loi,decret-loi,governmental,58,0.0003
+accord,accord,other,52,0.0003
+convention,convention,other,47,0.0002
+report,report,other,43,0.0002
+circulaire,circulaire,regulatory,24,0.0001
+list,list,other,10,0.0001
+register,register,other,7,0.0000
+notice,notice,other,6,0.0000
+ordre,ordre,other,4,0.0000
+protocole,protocole,other,4,0.0000
+minutes,minutes,other,2,0.0000
+summary,summary,other,1,0.0000
