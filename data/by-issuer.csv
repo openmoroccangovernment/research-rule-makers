@@ -1,31 +1,31 @@
 issuer,category,count,share
-(none),ministerial,162907,0.8445
-لوزير التعليم العالي والبحث العلمي والابتكار,ministerial,5912,0.0306
-للأمين العام للحكومة,governmental,2403,0.0125
-للوزير المنتدب لدى وزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المكلف بالتعليم العالي والبحث العلمي,ministerial,1751,0.0091
-لوزير الداخلية,ministerial,1596,0.0083
-لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات,ministerial,1526,0.0079
-لمجلس المنافسة,regulatory,954,0.0049
+(none),ministerial,160879,0.8437
+لوزير التعليم العالي والبحث العلمي والابتكار,ministerial,5913,0.0310
+للأمين العام للحكومة,governmental,2399,0.0126
+للوزير المنتدب لدى وزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المكلف بالتعليم العالي والبحث العلمي,ministerial,1753,0.0092
+لوزير الداخلية,ministerial,1576,0.0083
+لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات,ministerial,1527,0.0080
+لمجلس المنافسة,regulatory,954,0.0050
 لوزيرة الاقتصاد والمالية,ministerial,823,0.0043
 لوزير التربية الوطنية والتعليم الأولي والرياضة,ministerial,787,0.0041
-لوزير التعليم العالي والبحث العلمي وتكوين الأطر,ministerial,756,0.0039
+لوزير التعليم العالي والبحث العلمي وتكوين الأطر,ministerial,756,0.0040
 لوزير التجهيز والماء,ministerial,480,0.0025
 لوزير الاقتصاد والمالية وإصلاح الإدارة,ministerial,421,0.0022
 لوزير الصحة والحماية الاجتماعية,ministerial,418,0.0022
-لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابا ت,ministerial,342,0.0018
+لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابا ت,ministerial,343,0.0018
 لوزيرة الانتقال الطاقي والتنمية المستدامة,ministerial,320,0.0017
 لوزير النقل واللوجيستيك,ministerial,307,0.0016
-لوزير الصحة,ministerial,296,0.0015
+لوزير الصحة,ministerial,296,0.0016
 لوزير الشباب والثقافة والتواصل,ministerial,276,0.0014
 لوزير الإدماج الاقتصادي والمقاولة الصغرى والتشغيل والكفاءات,ministerial,269,0.0014
 لوزير الأوقاف والشؤون الإسلامية,ministerial,257,0.0013
-لوزير الفلاحة والصيد البحري,ministerial,246,0.0013
+لوزير الفلاحة والصيد البحري,ministerial,247,0.0013
 لوزير التجهيز والنقل واللوجيستيك والماء,ministerial,235,0.0012
 لرئيس الحكومة,governmental,227,0.0012
 لوزير التربية الوطنية والتعليم العالي وتكوين الأطر والبحث العلمي,ministerial,209,0.0011
 لوزير الطاقة والمعادن والبيئة,ministerial,207,0.0011
-du ministre des finances,ministerial,193,0.0010
-لوزير العدل,ministerial,191,0.0010
+لوزير العدل,ministerial,189,0.0010
+du ministre des finances,ministerial,178,0.0009
 لوزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي,ministerial,174,0.0009
 لوزير الداخلية ووزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات,ministerial,169,0.0009
 لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات ووزير الاقتصاد والمالية وإصلاح الإدارة,ministerial,169,0.0009
@@ -35,35 +35,34 @@ du ministre des finances,ministerial,193,0.0010
 لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات والوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية,ministerial,130,0.0007
 لوزير الاقتصاد والمالية,ministerial,128,0.0007
 لوزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي، الناطق الرسمي باسم الحكومة,ministerial,127,0.0007
-du ministre des travaux publics et des communications,ministerial,124,0.0006
-du ministre de l'agriculture et de la réforme agraire,ministerial,116,0.0006
+du ministre des travaux publics et des communications,ministerial,124,0.0007
 للوزيرة المنتدبة لدى رئيس الحكومة المكلفة بالانتقال الرقمي وإصلاح الإدارة,governmental,115,0.0006
+du ministre de l'agriculture et de la réforme agraire,ministerial,114,0.0006
 لوزير الطاقة والمعادن والماء والبيئة,ministerial,107,0.0006
 لوزير الاقتصاد والمالية والنجاعة العمومية,ministerial,101,0.0005
 للمدير العام للأمن الوطني,regulatory,96,0.0005
 لوزيرة السياحة والصناعة التقليدية والاقتصاد الاجتماعي والتضامني,ministerial,93,0.0005
 du directeur de l'Office régional de mise en valeur agricole du Haouz,ministerial,88,0.0005
-لوزيرة التضامن والإدماج الاجتماعي والأسرة,ministerial,82,0.0004
+لوزيرة التضامن والإدماج الاجتماعي والأسرة,ministerial,83,0.0004
 لوزيرة السياحة والصناعة التقليدية والنقل الجوي والاقتصاد الاجتماعي,ministerial,80,0.0004
-لوزير الفلاحة والاصلاح الزراعي,ministerial,78,0.0004
 لوزير المالية والاستثمارات,ministerial,78,0.0004
 للمندوب السامي للتخطيط,ministerial,72,0.0004
-du Premier ministre,governmental,66,0.0003
-لوزير المالية,ministerial,64,0.0003
+du Premier ministre,governmental,65,0.0003
 للوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية وكاتبة الدولة لدى وزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات المكلفة بالصيد البحري,ministerial,63,0.0003
 لوالي الجهة الشرقية,regulatory,63,0.0003
 لوزير الشؤون الخارجية والتعاون الإفريقي والمغاربة المقيمين بالخارج,ministerial,63,0.0003
+لوزير المالية,ministerial,63,0.0003
 وقع بالجريدة الرسمية,other,61,0.0003
 "du ministre de l’éducation nationale, de l’enseignement supérieur, de la formation des cadres et de la recherche scientifique",ministerial,60,0.0003
-لمدير المعهد المغربي للتقييس,regulatory,54,0.0003
+لمدير المعهد المغربي للتقييس,regulatory,55,0.0003
 لوزير التعليم العالي والعحث العلمي والابتكار,ministerial,54,0.0003
 لوزير الصناعة والتجارة والاقتصاد الأخضر والرقمي,ministerial,54,0.0003
-لوزير التربية الوطنية,ministerial,53,0.0003
 لوالي بنك المغرب,regulatory,51,0.0003
 لوزير التعليم العاجي والبحث العلمي والابتكار,ministerial,51,0.0003
-du ministre de l'intérieur,ministerial,48,0.0002
-لوزير الثقافة والشباب والرياضة,ministerial,48,0.0002
+لوزير التربية الوطنية,ministerial,49,0.0003
+لوزير الثقافة والشباب والرياضة,ministerial,48,0.0003
 "du ministre de l’industrie, du commerce et de la mise à niveau de l’économie",ministerial,46,0.0002
+du ministre de l'intérieur,ministerial,45,0.0002
 لمجلس هيئة مراقبة التأمينات والاحتياط الاجتماعي,regulatory,44,0.0002
 du ministre de la justice,ministerial,43,0.0002
 لوزير الشغل والإدماج المهني,ministerial,43,0.0002
@@ -77,13 +76,12 @@ du ministre de l'enseignement supérieur,ministerial,38,0.0002
 لوزير التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل,ministerial,37,0.0002
 لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات ووزير الداخلية ووزيرة الاقتصاد والمالية,ministerial,37,0.0002
 لوزير الفلاحة والصيد البحري والسيادة الغذائية,ministerial,37,0.0002
-du ministre de la santé publique,ministerial,36,0.0002
 للمندوب السامي لقدماء المقاومين وأعضاء جيش التحرير,ministerial,36,0.0002
-لمدير المكتب الجهوي للاستثمار الفلاحي لسوس ماسة,ministerial,36,0.0002
 لوزير الثقافة,ministerial,36,0.0002
-"du ministre des affaires administratives, secrétaire général du gouvernement",ministerial,35,0.0002
+du ministre de la santé publique,ministerial,35,0.0002
 لوزير التربية الوطنية و التعليم الأولي والرياضة,ministerial,35,0.0002
 "du ministre de l'éducation nationale, de l'enseignement supérieur, de la formation des cadres et de la recherche scientifique",ministerial,34,0.0002
+"du ministre des affaires administratives, secrétaire général du gouvernement",ministerial,34,0.0002
 للوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية,ministerial,34,0.0002
 "du ministre de l’énergie, des mines, de l’eau et de l’environnement",ministerial,33,0.0002
 لوالي جهة طنجة - تطوان - الحسيمة,ministerial,33,0.0002
@@ -97,10 +95,10 @@ du ministre de la santé publique,ministerial,36,0.0002
 لوزير الثقافة والشباب والرياضة، الناطق الرسمي باسم الحكومة,ministerial,30,0.0002
 لوزير السياحة والنقل الجوي والصناعة التقليدية والاقتصاد الاجتماعي,ministerial,30,0.0002
 لوزير الشباب والثقافة والتواصل والوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية,ministerial,30,0.0002
-du ministre de l’énergie et des mines,ministerial,29,0.0002
 لوزير التربية الوطنية والتكوين المهني والتعليم العا ي والبحث العلمي,ministerial,29,0.0002
 لوزير التربية الوطنية والتكوين المهني والتعليم العاجي والبحث العلمي,ministerial,29,0.0002
 "du ministre de l'agriculture et de la réforme agraire, du ministre de l'intérieur et du ministre des finances",ministerial,28,0.0001
+du ministre de l’énergie et des mines,ministerial,28,0.0001
 لوزيرة التضامن والتنمية الاجتماعية والمساواة والأسرة,ministerial,28,0.0001
 للرئيس المنتدب للمجلس الأعلى للسلطة القضائية,ministerial,27,0.0001
 لوزير الإدماج الاقتصادي والمقاولة الصغر والتشغيل والكفاءات,ministerial,27,0.0001
@@ -108,10 +106,11 @@ du ministre de l’énergie et des mines,ministerial,29,0.0002
 "du directeur des mines, de la géologie et de l'énergie",regulatory,26,0.0001
 للمجلس الأعلى للاتصال السمعي البصري,ministerial,26,0.0001
 لوزير الفلاحة والصيد البحر والتنمية القروية والمياه والغابات,ministerial,26,0.0001
-du ministre de l'énergie et des mines,ministerial,25,0.0001
 du ministre des travaux publics et des communica- tions,ministerial,25,0.0001
 لكاتبة الدولة لدى وزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات المكلفة بالصيد البحري,ministerial,25,0.0001
+لمدير المكتب الجهوي للاستثمار الفلاحي لسوس ماسة,ministerial,25,0.0001
 لوزير التربية الوطنية والتعليم الأو ي والرياضة,ministerial,25,0.0001
+لوزير الفلاحة والاصلاح الزراعي,ministerial,25,0.0001
 du directeur général de la sûreté nationale,ministerial,24,0.0001
 "du ministre des postes, des télégraphes et des téléphones",ministerial,23,0.0001
 du directeur des mines,regulatory,22,0.0001
@@ -120,6 +119,7 @@ du directeur des mines,regulatory,22,0.0001
 لوزير الفلاحة والتنمية القروية,ministerial,22,0.0001
 لوزير الفلاحة والصيد البحر والتنمية القر ية والمياه والغابات,ministerial,22,0.0001
 "du ministre de l'industrie, du commerce, de l'énergie et des mines",ministerial,21,0.0001
+du ministre de l'énergie et des mines,ministerial,21,0.0001
 "du ministre de l’agriculture, du développement rural et des pêches maritimes",ministerial,21,0.0001
 لرئيسة الحكومة,governmental,21,0.0001
 لوزيرة الطاقة والمعادن والتنمية المستدامة,ministerial,21,0.0001
@@ -142,7 +142,6 @@ du ministre de l'agriculture et du développement rural,ministerial,17,0.0001
 du ministre des transports,ministerial,17,0.0001
 لرئيس الحكومة ووزير العدل,governmental,17,0.0001
 لرئيس مجلس جماعة سيدي يوسف بن احمد,regulatory,17,0.0001
-du ministre de l'agriculture et de la pêche maritime,ministerial,16,0.0001
 لرئيس مجلس جماعة بوسكورة,regulatory,16,0.0001
 للرئيس الأول للمجلس الأعلى للحسابات,ministerial,16,0.0001
 لوالي جهة - تازة - الحسيمة - تاونات,regulatory,16,0.0001
@@ -151,6 +150,7 @@ du ministre de l'agriculture et de la pêche maritime,ministerial,16,0.0001
 لوزير التعليم العالي والشحث العلمي وتكوين الأطر,ministerial,16,0.0001
 لوزير الداخلية ووزير الفلاحة والصيد البحري والتنمية القروي ة والمياه والغابات,ministerial,16,0.0001
 لوزير الذكاء الاصطناعي والتحول الرقمي وإصلاح الإدارة,ministerial,16,0.0001
+du ministre de l'agriculture et de la pêche maritime,ministerial,15,0.0001
 "du ministre des postes, des télégraphes et des télé- phones",ministerial,15,0.0001
 «م.أ.ت.س.ب»,ministerial,15,0.0001
 لرئيس مجلس جماعة أكادير,ministerial,15,0.0001
@@ -168,7 +168,6 @@ du ministre de l'éducation nationale et de la formation des cadres,ministerial,
 لوزير الصناعة والتجارة والاستثمار والإدماج الاقتصادي,ministerial,14,0.0001
 لوزيرة السياحة والصناعة التقليدية والاقتصاد الاجتماعي والتضامن ي,ministerial,14,0.0001
 du ministre des finances et des investissements extérieurs,ministerial,13,0.0001
-du ministre délégué auprès du Premier ministre chargé des affaires administratives,governmental,13,0.0001
 لرئيسة مجلس جماعة مراكش,ministerial,13,0.0001
 لـوزير الـتـربـيـة الـوطـنـيـة والـتـعـلـيم الـعـالـي وتـكـوين الأطـر والـبـحث العلمي,ministerial,13,0.0001
 لكاتب الدولة لدى وزير السياحة والصناعة التقليدية المكلف بالصناعة التقليدية,ministerial,13,0.0001
@@ -178,7 +177,6 @@ du ministre délégué auprès du Premier ministre chargé des affaires administ
 لوالي جهة الرباط - سلا - القنيطرة,regulatory,13,0.0001
 لوالي جهة الشرق، عامل عمالة وجدة - أنجاد,ministerial,13,0.0001
 لوالي جهة فاس - مكناس,ministerial,13,0.0001
-لوزير الاشغال العمومية والتكوين المهني وتكوين الاطر,ministerial,13,0.0001
 لوزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي الناطق الرسمي باسم الحكومة,ministerial,13,0.0001
 du ministre des travaux publics et des communi- cations,ministerial,12,0.0001
 تأديبي لرئيس المجلس الوطني لهيئة المهندسين المعماريين,regulatory,12,0.0001
@@ -192,8 +190,6 @@ du ministre des travaux publics et des communi- cations,ministerial,12,0.0001
 لوزير الفلاحة والصيد البحر والتنمية القروية والمياه والغابا ت,ministerial,12,0.0001
 لوزيرة التضامن والمرأة والأسرة والتنمية الاجتماعية,ministerial,12,0.0001
 "du ministre de l'industrie, du commerce et de la mise à niveau de l'économie",ministerial,11,0.0001
-du ministre de l'éducation nationale,ministerial,11,0.0001
-"du ministre des travaux publics, de la formation professionnelle et de la formation des cadres",ministerial,11,0.0001
 لكاتب الدولة لدى وزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المكلف بالتعليم العالي والبحث العلمي,ministerial,11,0.0001
 للوزير المنتدب لدى رئيس الحكومة المكلف بالعلاقات مع البرلمان، الناطق الرسمي باسم الحكومة,parliamentary,11,0.0001
 للوزير المنتدب لدى وزير التربية الوطنية والتكوين المهني والتعليم العاجي والبحث العلمي المكلف بالتعليم العاجي والبحث العلمي,ministerial,11,0.0001
@@ -201,12 +197,14 @@ du ministre de l'éducation nationale,ministerial,11,0.0001
 لم لس المنافسة,ministerial,11,0.0001
 لوالي أهة طنجة - تطوان - الحسيمة,ministerial,11,0.0001
 لوالي جهة درعة - تافيلالت وعامل إقليم الرشيدية,ministerial,11,0.0001
+لوزير الاشغال العمومية والتكوين المهني وتكوين الاطر,ministerial,11,0.0001
 لوزير التجهيز والنقل,ministerial,11,0.0001
 لوزير التشغيل والشؤون الاجتماعية,ministerial,11,0.0001
 لوزير الفلاحة والصيد البحر7 والتنمية القروية والمياه والغابات ووزير الاقتصاد والمالية وإصلاح الإدارة,ministerial,11,0.0001
 لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات ووزير الداخلية,ministerial,11,0.0001
 لوزيرة الاقتصاد والمالية ووزير الصناعة والتجارة,ministerial,11,0.0001
 du ministre du commerce et de l'industrie,ministerial,10,0.0001
+du ministre délégué auprès du Premier ministre chargé des affaires administratives,governmental,10,0.0001
 لرئيس مجلس جماعة أولاد صالح,ministerial,10,0.0001
 لرئيس مجلس جماعة تازة,regulatory,10,0.0001
 للآمر بالصرف لمديرية الشؤون القنصلية والاجتماعية,ministerial,10,0.0001
@@ -214,13 +212,13 @@ du ministre du commerce et de l'industrie,ministerial,10,0.0001
 للوزير المنتدب لدى وزير الفلاحة والصيد البحري والسيادة الغذائية المكلف بالصيد البحري,ministerial,10,0.0001
 لمجل3 المنافسة,ministerial,10,0.0001
 لوالي جهة الدار البيضاء - سطات,ministerial,10,0.0001
-لوزير الصحة العمومية,ministerial,10,0.0001
 لوزير الصحة حالحماية الااتماعية,ministerial,10,0.0001
 لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات ووزير الداخلية والوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية,ministerial,10,0.0001
 لوزيرة السياحة والصناعة التقليدية والنقل الجوي والاقتصا د الاجتماعي,ministerial,10,0.0001
 du directeur général de l'Agence nationale de réglementation des télécommunications,regulatory,9,0.0000
 du ministre d'Etat chargé des affaires étrangères,ministerial,9,0.0000
 "du ministre de l'enseignement supérieur, de la recherche scientifique et de la formation des cadres",ministerial,9,0.0000
+du ministre de l'éducation nationale,ministerial,9,0.0000
 "du ministre de l'énergie, des mines, de l'eau et de l'environnement",ministerial,9,0.0000
 du ministre de l’agriculture et de la pêche maritime,ministerial,9,0.0000
 du ministre de l’intérieur,ministerial,9,0.0000
@@ -232,7 +230,6 @@ du ministre de l’intérieur,ministerial,9,0.0000
 لوالي جهة درعة - تافيلالت,ministerial,9,0.0000
 لوزير التجهيز والنقل و اللوجيستيك والماء,ministerial,9,0.0000
 لوزير التشغيل والتكوين المهني,ministerial,9,0.0000
-لوزير التشغيل والصناعة التقليدية والشؤون الاجتماعية,ministerial,9,0.0000
 لوزير التعليم العالي قالبحث العلمي قالابتكار,ministerial,9,0.0000
 لوزير الدولة المكلف بحقوق الإنسان والعلاقات مع البرلمان,parliamentary,9,0.0000
 لوزير السياحة والصناعة التقليدية والاقتصاد التضامني,ministerial,9,0.0000
@@ -244,7 +241,6 @@ du ministre d'Etat chargé de l'information,ministerial,8,0.0000
 "du ministre de l'enseignement supérieur, de la formation des cadres et de la recherche scientifique",ministerial,8,0.0000
 du secrétaire d'Etat auprès du Premier ministre chargé de la jeunesse et des sports,governmental,8,0.0000
 لرئيس مجلس جماعة تطوان,ministerial,8,0.0000
-للوزير الأول,ministerial,8,0.0000
 لوالي جهة طنجة - تطوان,ministerial,8,0.0000
 لوزير الداخلية ووزيرة الاقتصاد والمالية,ministerial,8,0.0000
 لوزير الصحة والحماية الاجتماعية ووزيرة الاقتصاد والمالي ة,ministerial,8,0.0000
@@ -257,7 +253,6 @@ du ministre du travail et des affaires sociales,ministerial,7,0.0000
 لرئيس مجلس جماعة أولاد تايمة,ministerial,7,0.0000
 للوزير المنتدب لدى وزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المكلف بالتعليم العالي والبحث العلم ي,ministerial,7,0.0000
 لوالي جهة مكناس ـ تافيلالت,ministerial,7,0.0000
-لوزير الأشغال العمومية والتكوين المهني وتكوين الأطر,ministerial,7,0.0000
 لوزير الإدماج الاقتصادي والمقاولة الصغرى والتشغيل والكفاءا ت,ministerial,7,0.0000
 لوزير التعليم العالي وتكوين الاطر والبحث العلمي,ministerial,7,0.0000
 لوزير الصناعة والتجارة والاستثمار والاقتصاد الرقمي,ministerial,7,0.0000
@@ -268,9 +263,9 @@ du ministre du travail et des affaires sociales,ministerial,7,0.0000
 لوزيرة الانتقال الطاقي والتنمية المستدامة ووزير الصناعة والتجارة,ministerial,7,0.0000
 du gouverneur de Bank Al-Maghrib,regulatory,6,0.0000
 du ministre d'Etat chargé de la coopération et de la formation des cadres,ministerial,6,0.0000
-du ministre des affaires administratives,ministerial,6,0.0000
 "du ministre du travail, des affaires sociales, de la jeunesse et des sports",ministerial,6,0.0000
 du secrétaire d'Etat auprès du Premier ministre chargé du plan et du développement régional,governmental,6,0.0000
+du secrétaire d'Etat aux finances,ministerial,6,0.0000
 تأديبي لرئيس المجلس الوطني للهيئة الوطنية للمهندسين المساحين الطبوغرافيين,regulatory,6,0.0000
 لرئيس مجلس جماعة رباط الخير,ministerial,6,0.0000
 لكاتب الدولة لدى وزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المكلف بالتكوين المهني,ministerial,6,0.0000
@@ -284,7 +279,6 @@ du secrétaire d'Etat auprès du Premier ministre chargé du plan et du dévelop
 لوزير الداخلية ووزير الاقتصاد والمالية وإصلاح الإدارة,ministerial,6,0.0000
 لوزير السياحة,ministerial,6,0.0000
 لوزير الشباب والرياضة,ministerial,6,0.0000
-لوزير الشبيبة والرياضة,ministerial,6,0.0000
 لوزير العدل والوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية,ministerial,6,0.0000
 لوزير العدل ووزير الداخلية,ministerial,6,0.0000
 لوزير الفلاحة قالصيد البحري قالتنمية القرقية قالمياه قالغابات,ministerial,6,0.0000
@@ -292,8 +286,8 @@ du secrétaire d'Etat auprès du Premier ministre chargé du plan et du dévelop
 "du ministre de l'industrie, du commerce et des télécommunications",ministerial,5,0.0000
 "du ministre de l'industrie, du commerce, de l'énergie et des mines et du ministre de l'économie, des finances, de la privatisation et du tourisme",ministerial,5,0.0000
 du ministre de l'énergie et des mines et du ministre des finances et de la privatisation,ministerial,5,0.0000
+du ministre des affaires administratives,ministerial,5,0.0000
 du ministre des affaires étrangères et de la coopération,ministerial,5,0.0000
-du secrétaire d'Etat aux finances,ministerial,5,0.0000
 interministériel,ministerial,5,0.0000
 تأديبي لرئيس المجلس الجهوي لهيئة المهندسين المعماريين الوطنية لجهة فاس - مكناس وأقاليم الرشيدية وميدلت وخنيفرة (منطقة مكناس),regulatory,5,0.0000
 لرئيس مجلس جماعة الفقيه بن صالح,regulatory,5,0.0000
@@ -303,6 +297,7 @@ interministériel,ministerial,5,0.0000
 لرئيس هيئة مراقبة التأمينات والاحتياط الاجتماعي,regulatory,5,0.0000
 لكاتبة الدولة لدى وزير الفلاحة والصيد البحري والتنمية القروي ة والمياه والغابات المكلفة بالصيد البحري,ministerial,5,0.0000
 للمندوب السامي للمياه والغابات ومحاربة التصحر,ministerial,5,0.0000
+للوزير الأول,ministerial,5,0.0000
 للوزير المنتدب لدى وزير التربية الوطنية والتكوين المهني والتعليم العال ي والبحث العلمي المكلف بالتعليم العالي والبحث العلمي,ministerial,5,0.0000
 للوزيرة المنتدبة لدى رئي8 الحكومة المكلفة بالانتقال الرقمي وإصلاح الإدارة,ministerial,5,0.0000
 للوزيرة المنتدبة لدى وزير الشؤون الخارجية والتعاون الإفريقي والمغاربة المقيمين بالخارج المكلفة بالمغاربة المقيمين بالخارج,ministerial,5,0.0000
@@ -321,7 +316,6 @@ interministériel,ministerial,5,0.0000
 لوزير الصحة والحماية الاختماعية,ministerial,5,0.0000
 لوزير الفلاحة والصيد البحر,ministerial,5,0.0000
 لوزير المالية والخوصصة,ministerial,5,0.0000
-لوزير النقل,ministerial,5,0.0000
 لوزيرة إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة ووزير الداخلية,ministerial,5,0.0000
 du haut commissaire aux anciens résistants et anciens membres de l'armée de libération,ministerial,4,0.0000
 du ministre d'Etat chargé des affaires culturelles,ministerial,4,0.0000
@@ -353,11 +347,11 @@ et du règlement. — Application de l'article 47 de la Constitution. Décision,
 لوالي جهة فاس - مكناس، عامل عمالة فاس,ministerial,4,0.0000
 لوزير الأوقاف والشؤ ن الإسلامية,ministerial,4,0.0000
 لوزير الدا لية,ministerial,4,0.0000
-لوزير الداخلية والاعلام,ministerial,4,0.0000
 لوزير الداخلية ووزير الصحة والحماية الاجتماعية,ministerial,4,0.0000
-لوزير الشؤون الثقافية,ministerial,4,0.0000
 لوزير الشباب والثقافة والرياضة,ministerial,4,0.0000
+لوزير الشبيبة والرياضة,ministerial,4,0.0000
 لوزير الشغل والإدماج المهني ووزير الاقتصاد والمالية وإصلاح الإدارة,ministerial,4,0.0000
+لوزير الصحة العمومية,ministerial,4,0.0000
 لوزير الصيد البحري والملاحة التجارية,ministerial,4,0.0000
 لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات وو ير الاقتصاد والمالية وإصلاح الإدا ة,ministerial,4,0.0000
 لوزير الفلاحة والصيد الشحري,ministerial,4,0.0000
@@ -421,6 +415,7 @@ royal,ministerial,3,0.0000
 لوزير الداخلية ووزير الفلاحة والصيد البحري والتنمي ة القروية والمياه والغابات,ministerial,3,0.0000
 لوزير الداخلية ووزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات والوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية,ministerial,3,0.0000
 لوزير الداخلية ووزيرة السياحة والصناعة التقليدية والاقتصاد الاجتماعي والتضامني,ministerial,3,0.0000
+لوزير الشؤون الثقافية,ministerial,3,0.0000
 لوزير الشؤون الخارجية والتعاو الإفريقي والمغاربة المقيمين بالخارج,ministerial,3,0.0000
 لوزير الشؤون الخارجية والتعاون الإفريقي والمغاربة المقيمين بالخارج والوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية,ministerial,3,0.0000
 لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات مقرر للأمين العام للحكومة,governmental,3,0.0000
@@ -490,11 +485,9 @@ du ministre délégué auprès du Premier ministre chargé de l'incitation de l'
 لرئيس مجلس جماعة عين البيضاء,ministerial,2,0.0000
 لرئيس مجلس جماعة عين عتيق,ministerial,2,0.0000
 لرئيس هيئة مراقبة التأمينات والاحتياط الاجتماعي بالنياب ة,regulatory,2,0.0000
-لكاتب الدولة لدى الوزير الأول المكلف بالشؤون العامة,governmental,2,0.0000
 لكاتبة الدولة لدى وزير الفلاحة والصيد البحري والتنمية القروية ي والمياه والغابات المكلفة بالصيد البحر,ministerial,2,0.0000
 للآمر بالصرف لمصلحة مراقبة المؤسسات والقاعات الرياضية,ministerial,2,0.0000
 للمندوب السامي لقدماء المقاومين وأعضاء جيش التحر ر,ministerial,2,0.0000
-للمندوب السامي لقدماء المقاومين واعضاء جيش التحرير,ministerial,2,0.0000
 للمندوب الوزاري المكلف بحقوق الإنسان,ministerial,2,0.0000
 للوز ر المنتدب لدى وز ر التربية الوطنية والتكو ن المهني والتعليم العالي والبحث العلمي المكلف بالتعليم العالي والبحث العلمي,ministerial,2,0.0000
 للوزير المنتدب لدى الوزير الاول المكلف بالتخطيط,governmental,2,0.0000
@@ -524,6 +517,7 @@ du ministre délégué auprès du Premier ministre chargé de l'incitation de l'
 لوز ر الفلاحة والصيد البحري والتنمية القرو ة والمياه والغابات,ministerial,2,0.0000
 لوز رة إعداد التراب الوطني والتعمير والإسكان وسياسة المدين ة,ministerial,2,0.0000
 لوز رة إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة,ministerial,2,0.0000
+لوزير الأشغال العمومية والتكوين المهني وتكوين الأطر,ministerial,2,0.0000
 لوزير الإدماج الاقتصادي والمقاولة الصغرى والتشغي1 والكفاءات,ministerial,2,0.0000
 لوزير الإدماج الاقتصادي والمقاولة الصغرى والتشغيل والكفاءات ل,ministerial,2,0.0000
 لوزير الاقتصاد والمالية وإصلاح الإدارة ووزيرة السياحة والصناعة التقليدية والنقل الجوي والاقتصاد الاجتماعي ووزير الشغل والإدماج المهني,ministerial,2,0.0000
@@ -573,6 +567,7 @@ du ministre délégué auprès du Premier ministre chargé de l'incitation de l'
 لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات ووزير التعليم العالي والبحث العلمي والابتكار,ministerial,2,0.0000
 لوزير الفلاحة والصيد البحري والتنمية القروية والمياه والغابات ووزير الداخلية ووزير الاقتصاد والمالية وإصلاح الإدارة,ministerial,2,0.0000
 لوزير الفلاحة والصيد البحري ووزير الاقتصاد والمالية,ministerial,2,0.0000
+لوزير النقل,ministerial,2,0.0000
 لوزير النقل واللوجيستيك ووزيرة الانتقال الطاقي والتنمية المستدامة,ministerial,2,0.0000
 لوزير النقل والملاحة التجارية,ministerial,2,0.0000
 لوزير0 التضامن والإدماج الاجتماعي والأسر0,ministerial,2,0.0000
@@ -615,7 +610,6 @@ de crédit acheteur conclue entre le gouvernement du Royaume du Maroc et le Cré
 "de crédit conclue entre d'une part, le gouvernement du Royaume du Maroc et d'autre part, la Banque française du commerce extérieur et la Banque marocaine du commerce extérieur. Décret",other,1,0.0000
 "de crédit conclue entre d'une part, le gouvernement du Royaume du Maroc, et d'autre part, la Société générale et la Banque marocaine du commerce extérieur. Semences à cultiver. – Conditions d'importation et de commercialisation. Matériels, outillages et biens d'équipement exclus du bénéfice de l'exonération du droit d'importation. Rectificatif au « Bulletin officiel »",other,1,0.0000
 "de crédit conclue entre le gouvernement du Royaume du Maroc et la BMCE - Bank, Paris. Décret",other,1,0.0000
-de crédit-acheteur conclue entre le Royaume du Maroc et Banco Santander SA de C. Décret,other,1,0.0000
 de financement conclu entre le gouvernement du Royaume du Maroc et I. Aircraft industries Ltd. Décret,other,1,0.0000
 de finances pour l'année 1975. Rectificatif au « Bulletin officiel »,parliamentary,1,0.0000
 de finances pour l'année 1977. Rectificatif au « Bulletin officiel »,parliamentary,1,0.0000
@@ -709,7 +703,6 @@ du ministre de l’emploi et de la formation professionnelle et du ministre de l
 "du ministre de l’intérieur, du ministre de l’économie et des finances et du ministre de l’agriculture et de la pêche maritime",ministerial,1,0.0000
 "du ministre de l’intérieur, du ministre des finances et de la privatisation et du ministre de l’agriculture, du développement rural et des pêches maritimes",ministerial,1,0.0000
 "du ministre de l’économie et des finances et du secrétaire d’Etat auprès de la ministre de l’énergie, des mines, de l’eau et de l’environnement, chargé de l’eau et de l’environnement",ministerial,1,0.0000
-"du ministre de l’éducation nationale, de l’enseignement supérieur, de la formation des cadres et de la recherche scientifique et du ministre de la santé",ministerial,1,0.0000
 du ministre de l’énergie et des mines et du ministre des finances et de la privatisation,ministerial,1,0.0000
 "du ministre de l’énergie, des mines, de l’eau et l’environnement",ministerial,1,0.0000
 du ministre de l’équipement et des transports,ministerial,1,0.0000
@@ -722,9 +715,7 @@ du ministre des finances et du secrétaire d'Etat auprès du Premier ministre ch
 du ministre des habous et des affaires islamiques,ministerial,1,0.0000
 du ministre des pêches maritimes,ministerial,1,0.0000
 du ministre des pêches maritimes et de la marine marchande,ministerial,1,0.0000
-du ministre des transports et du ministre délégué auprès du Premier ministre chargé des affaires administratives,governmental,1,0.0000
 du ministre des travaux publics et des com- munications et du ministre des finances,ministerial,1,0.0000
-"du ministre du commerce et de l'industrie, du ministre des travaux publics, de la formation professionnelle et de la formation des cadres et du ministre de l'habitat",ministerial,1,0.0000
 "du ministre du commerce, de l'industrie, des mines et de la marine marchande et du ministre des finances",ministerial,1,0.0000
 "du ministre du développement social, de la famille et de la solidarité",ministerial,1,0.0000
 du ministre du plan et du développement régional,ministerial,1,0.0000
@@ -930,7 +921,6 @@ sur un code de conduite des conférences maritimes établi par la conférence de
 للوزير المكلف بالمغاربة المقيمين بالخارج وشؤون الهجرة,ministerial,1,0.0000
 للوزير المكلف بتحديث القطاعات العـامة,ministerial,1,0.0000
 للوزير المنتدب لدا حزيرة الاقتصاد حالمالية المكلف بالميزانية,ministerial,1,0.0000
-للوزير المنتدب لدى الوزير الأول المكلف بالجالية المغربية القاطنة بالخارج,governmental,1,0.0000
 للوزير المنتدب لدى الوزير الأول المكلف بالشؤون الادارية,governmental,1,0.0000
 للوزير المنتدب لدى الوزير الاول المكلف بالشؤون الادارية,governmental,1,0.0000
 للوزير المنتدب لدى رئي2 الحكومة المكلف بالوظيفة العمومية وتحديث الإدارة,ministerial,1,0.0000
@@ -1011,7 +1001,6 @@ sur un code de conduite des conférences maritimes établi par la conférence de
 لوزير ال كنى وسياسة المدينة,ministerial,1,0.0000
 لوزير ال0اقة والمعادن والبيئة,ministerial,1,0.0000
 لوزير ال3اقة والمعادن والبيئة,ministerial,1,0.0000
-لوزير الأشغال العمومية والتكوين المهني وتكوين الاطر,ministerial,1,0.0000
 لوزير الأوقاف والشؤون الإسلامية والوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية,ministerial,1,0.0000
 لوزير الأوقاف والشؤون الإسلامية ووزير الاقتصاد والمالية وإصلاح الإدارة,ministerial,1,0.0000
 لوزير الإدماج الاقتصادي والمقاولة الصغر والتشغيل والكفاءات ل,ministerial,1,0.0000
@@ -1031,7 +1020,6 @@ sur un code de conduite des conférences maritimes établi par la conférence de
 لوزير الاقتصاد والمالية وإصلاح الإدارة ووزير الفلاحة والصيد ي و البحر والتنمية القر ية والمياه والغابات,ministerial,1,0.0000
 لوزير الاقتصاد والمالية والوزير المنتدب لدى رئيس الحكومة المكلف بإصلاح الإدارة وبالوظيفة العمومية,governmental,1,0.0000
 لوزير الت1بية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي ، الناطق الرسمي باسم الحكومة,ministerial,1,0.0000
-لوزير التجارة الخارجية والاستثمارات الخارجية والسياحة,ministerial,1,0.0000
 لوزير التجارة والصناعة ووزير الأشغال العمومية والتكوين المهني وتكوين الاطر,ministerial,1,0.0000
 لوزير التجهيز و الماء,ministerial,1,0.0000
 لوزير التجهيز والتكوين المهني وتكوين الاطر,ministerial,1,0.0000
@@ -1050,7 +1038,6 @@ sur un code de conduite des conférences maritimes établi par la conférence de
 لوزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي والوزير المنتدب لدى وزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي المكلف بالتعليم العالي والبحث العلمي,ministerial,1,0.0000
 لوزير التربية الوطنية والتكوين المهني والتعليم العالي والبحث العلمي، الناطق الرسمي باسم الحكومة ووزير الصحة,ministerial,1,0.0000
 لوزير التربية الوطنية والتكوين المهني ووزير التعليم العالي والبحث العلمي وتكوين الأطر,ministerial,1,0.0000
-لوزير التربية الوطنية ووزير الصحة العمومية,ministerial,1,0.0000
 لوزير التشغيل,ministerial,1,0.0000
 لوزير التشغيل والشؤون الاجتماعية ووزير الاقتصاد والمالي ة,ministerial,1,0.0000
 لوزير التعليم العالي والبحث العلمي والابتكار والوزيرة المنتدبة لدى رئيس الحكومة المكلفة بالانتقال الرقمي وإصلاح الإدارة والوزير المنتدب لدى وزيرة الاقتصاد والمالية المكلف بالميزانية,governmental,1,0.0000
@@ -1086,7 +1073,6 @@ sur un code de conduite des conférences maritimes établi par la conférence de
 لوزير الداخلية ووزيرة الاقتصاد والمالية ووزير الصحة والحماية الاجتماعية,ministerial,1,0.0000
 لوزير الداخلية ووزيرة الاقتصاد والمالية ووزير النقل واللوجيستيك,ministerial,1,0.0000
 لوزير الداخلية ووزيرة السياحة والصناعة التقليدية والاقتصا د الاجتماعي والتضامني,ministerial,1,0.0000
-لوزير الدولة المكلف بالشؤون الخارجية والتعاون,ministerial,1,0.0000
 لوزير الذكاء الاصطناعي والتحو الرقمي وإصلاح الإدارة,ministerial,1,0.0000
 لوزير الس8نى وسياسة المدينة,ministerial,1,0.0000
 لوزير السكنى,ministerial,1,0.0000

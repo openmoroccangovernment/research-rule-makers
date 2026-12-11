@@ -13,6 +13,7 @@ CORPUS_SNAPSHOT to read a saved snapshot instead of the network.
 from __future__ import annotations
 
 import csv
+import gzip
 import hashlib
 import json
 import os
@@ -21,6 +22,7 @@ import sys
 import time
 import unicodedata
 import urllib.error
+import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
 from datetime import date
@@ -32,6 +34,10 @@ DATA = ROOT / "data"
 API = os.environ.get("CORPUS_API", "https://api.journal.openmoroccangovernment.site").rstrip("/")
 CACHE = os.environ.get("CORPUS_CACHE") or None
 SNAPSHOT = os.environ.get("CORPUS_SNAPSHOT") or None
+# A pinned corpus dataset (services/datasets of journal.omg.ma): a published directory
+# (DATASET_DIR, its latest.json) or a version served at /dataset/{version} (DATASET_VERSION).
+DATASET_DIR = os.environ.get("DATASET_DIR") or None
+DATASET_VERSION = os.environ.get("DATASET_VERSION") or None
 
 PAGE_SIZE = 100
 RETRIES = 12
@@ -150,6 +156,63 @@ def collection(path: str, retries: int = RETRIES) -> tuple[list[dict], int | Non
 def load_snapshot(path: str) -> dict:
     with open(path, encoding="utf-8") as handle:
         return json.load(handle)
+
+
+# --------------------------------------------------------------------------
+# Dataset
+# --------------------------------------------------------------------------
+
+
+def dataset_manifest() -> dict | None:
+    """The pinned dataset's manifest, from DATASET_DIR or DATASET_VERSION."""
+    if DATASET_DIR:
+        with open(os.path.join(DATASET_DIR, "latest.json"), encoding="utf-8") as handle:
+            return json.load(handle)
+    if DATASET_VERSION:
+        return http_json(resolve("/dataset/" + urllib.parse.quote(DATASET_VERSION, safe="")))
+    return None
+
+
+def dataset_rows(manifest: dict, name: str) -> list[dict]:
+    """One table of the pinned dataset, as the database rows it carries."""
+    entry = next((table for table in manifest.get("tables") or [] if table["name"] == name), None)
+    if entry is None:
+        return []
+    version = manifest["version"]
+    if DATASET_DIR:
+        path = os.path.join(DATASET_DIR, version, entry["file"])
+        if not os.path.exists(path):
+            return []
+        with gzip.open(path, "rt", encoding="utf-8") as handle:
+            return [json.loads(line) for line in handle if line.strip()]
+    url = resolve(
+        "/dataset/%s/%s"
+        % (urllib.parse.quote(version, safe=""), urllib.parse.quote(entry["file"], safe=""))
+    )
+    request = urllib.request.Request(url, headers={"Accept": "application/gzip", "User-Agent": USER_AGENT})
+    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+        body = response.read()
+    return [json.loads(line) for line in body.decode("utf-8").splitlines() if line.strip()]
+
+
+def entry_resource(row: dict) -> dict:
+    """An Entry row as the api's entry resource (the shape the study reads)."""
+    attributes = dict(row)
+    attributes["issue"] = row.get("number")
+    return {
+        "type": "entries",
+        "id": "%s/%s/%s" % (row.get("language"), row.get("number"), row.get("position")),
+        "attributes": attributes,
+    }
+
+
+def issue_resource(row: dict) -> dict:
+    """An Issue row as the api's issue resource."""
+    return {
+        "type": "issues",
+        "id": "%s/%s" % (row.get("language"), row.get("number")),
+        "attributes": dict(row),
+    }
 
 
 # --------------------------------------------------------------------------
@@ -464,8 +527,22 @@ def main() -> int:
     entry_total: int | None = None
     issue_total: int | None = None
     registry_note: str | None = None
+    dataset_version: str | None = None
+    dataset_as_of: str | None = None
 
-    if SNAPSHOT:
+    if DATASET_DIR or DATASET_VERSION:
+        manifest = dataset_manifest()
+        if manifest is None:
+            notes.append("dataset: no manifest")
+        else:
+            dataset_version = manifest.get("version")
+            dataset_as_of = manifest.get("asOf")
+            entries = [entry_resource(row) for row in dataset_rows(manifest, "entries")]
+            issues = [issue_resource(row) for row in dataset_rows(manifest, "issues")]
+            entry_total = len(entries)
+            issue_total = len(issues)
+            print(f"read dataset {dataset_version}: {len(entries)} entries, {len(issues)} issues")
+    elif SNAPSHOT:
         snapshot = load_snapshot(SNAPSHOT)
         entries = snapshot.get("entries") or []
         issues = snapshot.get("issues") or []
@@ -610,7 +687,9 @@ def main() -> int:
 
     # Optional supplementary registry count; its rows are combinations, only
     # meta.total counts documents, so nothing is invented from them.
-    if not SNAPSHOT:
+    if dataset_version:
+        registry_note = f"Read from corpus dataset {dataset_version} (cut {dataset_as_of or 'unknown'})."
+    elif not SNAPSHOT:
         try:
             counts = http_json(resolve("/registry/counts"), retries=3)
             meta = counts.get("meta") or {}
@@ -640,6 +719,8 @@ def main() -> int:
         overall=overall,
         notes=notes,
         registry_note=registry_note,
+        dataset_version=dataset_version,
+        dataset_as_of=dataset_as_of,
     )
     return 0
 
@@ -682,6 +763,8 @@ def write_report(**study) -> None:
     overall = study["overall"]
     notes = study["notes"]
     registry_note = study["registry_note"]
+    dataset_version = study["dataset_version"]
+    dataset_as_of = study["dataset_as_of"]
 
     total = len(kept)
     dates = [row["effective_date"] for row in kept if row["effective_date"]]
@@ -702,7 +785,7 @@ def write_report(**study) -> None:
     add(
         "Research project #3 of [journal.omg.ma](https://journal.omg.ma), the open Moroccan legal "
         "corpus. Partners: Moroccan law faculties. Every figure below is generated by `sync.py` "
-        "from the corpus API; the CSVs under `data/` carry the full tables."
+        "from the corpus API or a pinned corpus dataset; the CSVs under `data/` carry the full tables."
     )
     add("")
 
@@ -717,9 +800,13 @@ def write_report(**study) -> None:
 
     add("## Data")
     add("")
-    add(f"- Source: the corpus API at `{API}` (JSON:API 1.1), read in this run.")
-    add(f"- Entries read: {len(rows):,}" + (f" of {entry_total:,} the API listed" if entry_total else "") + ".")
-    add(f"- Issues read: {len(issues):,}" + (f" of {issue_total:,} the API listed" if issue_total else "") + ".")
+    if dataset_version:
+        add(f"- Dataset: `{dataset_version}` (pinned; cut {dataset_as_of or 'unknown'}), read instead of the api.")
+    else:
+        add(f"- Source: the corpus API at `{API}` (JSON:API 1.1), read in this run.")
+    origin = "the dataset carries" if dataset_version else "the API listed"
+    add(f"- Entries read: {len(rows):,}" + (f" of {entry_total:,} {origin}" if entry_total else "") + ".")
+    add(f"- Issues read: {len(issues):,}" + (f" of {issue_total:,} {origin}" if issue_total else "") + ".")
     if dates:
         add(f"- Texts span {min(dates)} to {max(dates)} by the text's own date (else the issue's).")
     if latest_issue:
